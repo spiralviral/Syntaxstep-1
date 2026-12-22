@@ -1,0 +1,6 @@
+{
+  "name": "SYNTAXSTEP",
+  "description": "An interactive black, white, and red audiovisual synthesizer, algorithmic sequencer, track BPM analyzer, and 286-style generative vectorscope studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
